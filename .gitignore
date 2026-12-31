@@ -1,0 +1,58 @@
+# Installed dependencies and local package caches
+.venv/
+venv/
+node_modules/
+.npm-cache/
+.cache/
+
+# Python bytecode, test caches and coverage reports
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+coverage/
+htmlcov/
+
+# Generated frontend build and TypeScript cache
+/frontend/dist/
+*.tsbuildinfo
+
+# Personal ride data and generated application state
+# Includes SQLite, parsed GPS tracks, runtime settings, export jobs,
+# exported videos/images, browser profiles, logs and test evidence.
+/data/
+/downloads/
+*.[fF][iI][tT]
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Local credentials and environment overrides; keep example configuration
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Logs, temporary files and local review dump
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+/review-code.txt
+
+# Operating system and local IDE metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+/.idea/

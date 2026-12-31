@@ -1,0 +1,20 @@
+{
+  "description": "Synthetic desensitized test cases for TrailBloom unit tests (no real user tracks)",
+  "base_utc_ms": 1767225600000,
+  "locations": [
+    {"name": "shanghai_people_square_wgs84", "lat": 31.2304, "lon": 121.4737},
+    {"name": "outside_china_nyc", "lat": 40.7128, "lon": -74.006},
+    {"name": "antimeridian_edge", "lat": 0.0, "lon": 179.999}
+  ],
+  "classification_cases": [
+    {"sport": "cycling", "sub_sport": "road", "gps": 10, "expected": "OUTDOOR_TRACK"},
+    {"sport": "cycling", "sub_sport": "road", "gps": 1, "expected": "OUTDOOR_NO_TRACK"},
+    {"sport": "cycling", "sub_sport": "indoor_cycling", "gps": 500, "expected": "INDOOR"},
+    {"sport": "cycling", "sub_sport": "virtual_activity", "gps": 20, "expected": "INDOOR"},
+    {"sport": "cycling", "sub_sport": "spin", "gps": 0, "expected": "INDOOR"},
+    {"sport": "cycling", "sub_sport": "indoor_training", "gps": 0, "expected": "INDOOR"},
+    {"sport": "running", "sub_sport": "road", "gps": 50, "expected": "NON_CYCLING"},
+    {"sport": null, "sub_sport": "road", "gps": 50, "expected": "REVIEW_REQUIRED"},
+    {"sport": "cycling", "sub_sport": null, "gps": 50, "expected": "REVIEW_REQUIRED"}
+  ]
+}
